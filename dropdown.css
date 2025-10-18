@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    overflow-x: hidden;
+    color: rgb(152, 51, 85);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 24px;
+    border-bottom: 1px solid gainsboro ;
+}
+
+header ul li {
+    display: inline-block;
+    list-style: none;
+    margin: 0 30px;
+}
+ header ul li a{
+     text-decoration: none;
+     color: palevioletred;
+     padding: 22px 0;
+     display: inline-block;
+     transition: all ease 0.3s;
+     font-size: 18px;
+ }
+ header ul li a:hover{
+    color: rgb(131, 13, 53);
+ }
+
+ header ul .submenu{
+    position: absolute;
+    width: 200px;
+    background-color: plum;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.384);
+    margin-top: -50px;
+    opacity: 0;
+    z-index: -999;
+    transition: all ease 0.3s;
+ }
+
+ header ul li:hover .submenu{
+    z-index: 999;
+    opacity: 1;
+    margin-top: 0;
+ }
+ header ul .submenu li{
+        margin: 0;
+        width: 100%;
+ }
+ header ul .submenu li a{
+    padding: 15px 20px;
+    display: inline-block;
+    width: 100%;
+    columns: ;
+    font-size: 15px;
+ }
+ header ul .submenu li:hover{
+    display: inline-block;
+    background-color: white;
+    color: purple;
+ }
